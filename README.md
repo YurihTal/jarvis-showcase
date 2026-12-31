@@ -2,14 +2,14 @@
 
 **AI command center for the desktop: every task, contact, plan and AI provider on one screen, with an emergency stop.**
 
-[Portfolio](https://yurihtal.github.io/#software) · [LinkedIn](https://www.linkedin.com/in/yurihlebanja/) · [Book a live demo](https://calendly.com/yurihlebanja/quickchat)
+[Portfolio](https://yurihtal.github.io/tech/) · [LinkedIn](https://www.linkedin.com/in/yurihlebanja/) · [Book a live demo](https://calendly.com/yurihlebanja/quickchat)
 
 ![JARVIS command center: system health, schedule and alerts on the left, a glowing AI core in the middle, tasks, AI provider status and an emergency stop on the right.](screenshots/cover.jpg)
 
 > The source code is private. This repository shows what JARVIS 2.0 looks like and how it is built.
-> All screenshots use sample data for a fictional machine shop.
+> All screenshots use made-up data for a fictional IT services team.
 
-**Status:** In active development. Version 2.0 is an alpha: the command center and all pages are built, and hardening and release are next.
+**Status:** Version 2.0.0 is built. Final live checks come before the release.
 
 ## Highlights
 
@@ -18,7 +18,9 @@
 - **Multi-provider AI:** Claude, Groq, Gemini, Mistral, NVIDIA or local Ollama, with fallback and a monthly budget
 - **Safe tool use:** approval cards show the exact change, every action is logged and changes can be undone
 - **Life Planner built in:** goals, habits, routines and a weekly timeline next to tasks, contacts and deals
-- **Engineering:** 88 architecture decision records, a threat model and 4,200+ automated tests, built on the ECHO core
+- **Goals that follow up:** progress and pace for each goal, with a reminder to record results
+- **Search everything:** Ctrl+Space finds tasks, notes, contacts, deals, table rows, pages and settings
+- **Engineering:** 94 design decisions on record, a threat model and 5,000+ automated tests, built on the ECHO core
 
 ## Screens
 
@@ -33,9 +35,11 @@
 | **Habits and routines** | **Contacts** |
 | ![If-then habit plans, streaks and time routines](screenshots/habits.jpg) | ![People with last contact and follow-up dates](screenshots/contacts.jpg) |
 | **Tables** | **Notes** |
-| ![Tool inventory grid with Excel and CSV export](screenshots/tables.jpg) | ![A Markdown setup sheet linked to its project](screenshots/notes.jpg) |
+| ![Server inventory grid with Excel and CSV export](screenshots/tables.jpg) | ![A Markdown restore test runbook linked to its project](screenshots/notes.jpg) |
 | **AI Core** | **Activity** |
 | ![Conversation, provider routing, budget and memory](screenshots/ai-core.jpg) | ![Audit trail of every change with Undo](screenshots/activity.jpg) |
+| **Day planner** | **Search everything** |
+| ![Today's top three tasks, habits and a timeline](screenshots/day.jpg) | ![One search box across tasks, notes, projects, deals and table rows](screenshots/search.jpg) |
 | **Modules** |  |
 | ![Every page of the app in one place](screenshots/modules.jpg) |  |
 
